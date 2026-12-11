@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0E6B56" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>Keep Finance - AI agents for business finances in Georgia</title>
+    <meta
+      name="description"
+      content="Keep Finance brings your bank statements, RS.ge invoices and receipts together. Its AI agents sort every transaction, forecast your cash and answer questions in Georgian, English and Russian."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Keep Finance" />
+    <meta property="og:title" content="Keep Finance - AI agents for your business finances" />
+    <meta
+      property="og:description"
+      content="AI finance assistant for small and medium businesses in Georgia: bank, RS.ge and receipts in one place, with cash forecasts and answers that link to their sources."
+    />
+    <meta property="og:url" content="https://keepfinance.ge/" />
+    <meta property="og:image" content="https://keepfinance.ge/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Keep Finance: the headline and the product tour" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Apply theme and locale before first paint to avoid a flash.
+      (function () {
+        try {
+          var t = localStorage.getItem('kf.theme');
+          var dark =
+            t === 'dark' ||
+            ((!t || t === 'system') && matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+          var q = new URLSearchParams(location.search).get('lang');
+          if (q === 'ka' || q === 'en' || q === 'ru') localStorage.setItem('kf.locale', q);
+          var l = localStorage.getItem('kf.locale');
+          if (l === 'ka' || l === 'en' || l === 'ru') document.documentElement.lang = l;
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-CybALMII.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-Dl_DZoUm.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-OAKHSfUO.css">
+    <script>(function(){function a(r,h,s){var l=document.createElement('link');l.rel=r;l.href=h;l.crossOrigin='';if(s)l.as=s;document.head.appendChild(l)}["/assets/LandingPage-pKldvtND.js","/assets/rolldown-runtime-Dl_DZoUm.js","/assets/date-C1GIPETD.js","/assets/arrow-right-DcfpUYLS.js","/assets/database-DFBqVz7Z.js","/assets/scale-Blnhuk7w.js","/assets/shield-check-306zJ7DT.js","/assets/PreferencesMenu-GWze2Oln.js","/assets/circle-check-BAN2LeWL.js","/assets/plus-CcDadrn-.js","/assets/eye-D4cEURMF.js"].forEach(function(h){a('modulepreload',h)});["/assets/LandingPage-fOJvfYOR.css"].forEach(function(h){a('preload',h,'style')})})();</script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

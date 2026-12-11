@@ -1,0 +1,1 @@
+import{Et as e,c as t}from"./index-CybALMII.js";import{t as n}from"./useQuery-BfBNqEpU.js";var r={all:[`health`],status:()=>[...r.all,`status`]};function i(n){return t(`/health`,e,{acceptStatuses:[503],...n?{signal:n}:{}})}function a(){return n({queryKey:r.status(),queryFn:({signal:e})=>i(e),refetchInterval:15e3,retry:!1})}export{a as t};
